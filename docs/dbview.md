@@ -16,5 +16,5 @@
 *  no options
 
 ## SOURCE
-https://github.com/orix-software/dbview
+https://github.com/assinie/dbview
 
